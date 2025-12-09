@@ -1,3 +1,7 @@
 import { StudentInterface } from "./types";
 
-export const db: StudentInterface[] = [];
+export const db: StudentInterface[] = [
+    { id: "1", name: "Alice", age: 20 },
+    { id: "2", name: "Bob", age: 22 },
+    { id: "3", name: "Charlie", age: 23 }
+];
